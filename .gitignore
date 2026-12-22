@@ -1,0 +1,5 @@
+.dart_tool/
+build/
+.DS_Store
+cpu_benchmark
+docs/media/raw-capture.mp4

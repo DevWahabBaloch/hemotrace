@@ -1,0 +1,4 @@
+#include "ephemeral/Flutter-Generated.xcconfig"
+
+// Flutter 3.41 cannot verify universal binaries under Xcode 27.
+ARCHS = arm64

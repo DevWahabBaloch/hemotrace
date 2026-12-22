@@ -1,0 +1,23 @@
+name: hemotrace_app
+description: Design a smart ring's optical sensor with photons traced on your own GPU.
+publish_to: none
+version: 0.1.0+1
+
+environment:
+  sdk: ^3.11.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  hemotrace:
+    path: ../packages/hemotrace
+  hemotrace_metal:
+    path: ../packages/hemotrace_metal
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true

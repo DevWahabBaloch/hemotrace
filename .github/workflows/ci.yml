@@ -1,0 +1,22 @@
+name: CI
+on: [push, pull_request]
+
+jobs:
+  test:
+    # Apple-silicon runner. GPU tests are not run here: hosted runners have no
+    # dependable Metal device, so run them locally.
+    runs-on: macos-15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: subosito/flutter-action@v2
+        with:
+          flutter-version: 3.41.9
+      - name: Engine
+        working-directory: packages/hemotrace
+        run: dart pub get && dart analyze && dart test
+      - name: Metal package
+        working-directory: packages/hemotrace_metal
+        run: dart pub get && dart analyze
+      - name: App
+        working-directory: app
+        run: flutter pub get && flutter analyze && flutter test

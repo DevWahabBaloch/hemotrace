@@ -1,0 +1,16 @@
+name: hemotrace_metal
+description: Metal compute backend for hemotrace (iOS and macOS), through Dart FFI.
+version: 0.1.0
+publish_to: none
+environment:
+  sdk: ^3.11.0
+dependencies:
+  code_assets: any
+  ffi: any
+  hemotrace:
+    path: ../hemotrace
+  hooks: any
+  logging: any
+  native_toolchain_c: any
+dev_dependencies:
+  test: ^1.25.0
